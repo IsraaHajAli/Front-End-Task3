@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Add New Course</title>
+
+<style>
+
+body{
+font-size:22px;
+text-align:center;
+}
+
+h1{
+font-size:40px;
+}
+
+nav{
+font-size:20px;
+margin-bottom:20px;
+}
+
+form{
+font-size:20px;
+}
+
+input{
+font-size:18px;
+padding:5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="index.html">Home</a> |
+<a href="mycourses.html">My Courses</a> |
+<a href="newcourse.html">Add Course</a>
+</nav>
+
+<h1>Add New Course</h1>
+
+<form>
+
+<label>Course Name:</label><br>
+<input type="text" name="coursename"><br><br>
+
+<label>Course Price:</label><br>
+<input type="number" name="price"><br><br>
+
+<label>Course Image:</label><br>
+<input type="file" name="image"><br><br>
+
+<label>Course Type:</label><br>
+<input type="radio" name="type" value="online"> Online
+<input type="radio" name="type" value="offline"> Offline
+<br><br>
+
+<label>Instructor:</label><br>
+<input type="checkbox" name="inst1"> Ahmad<br>
+<input type="checkbox" name="inst2"> Ali<br>
+<input type="checkbox" name="inst3"> Sara<br>
+<input type="checkbox" name="inst4"> Omar<br><br>
+
+<input type="submit" value="Add Course">
+
+</form>
+
+</body>
+</html>
